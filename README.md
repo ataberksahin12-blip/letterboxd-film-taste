@@ -4,7 +4,7 @@ An exploratory data analysis of my own film-watching history, built from my pers
 
 ## Data
 
-- Source: my own Letterboxd account export (ratings, watch log, reviews)
+- Source: my own Letterboxd account export (ratings, watch log)
 - Size: 385+ entries (might increase day by day), including a few short films and miniseries
 - Enrichment: film metadata (genre, runtime, director, country, total viewers) may be added from open sources such as TMDB
 
