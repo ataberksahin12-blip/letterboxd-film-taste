@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal Letterboxd export (never commit)
+data/raw/
+reviews.csv
