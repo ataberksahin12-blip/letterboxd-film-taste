@@ -231,3 +231,5 @@ orphaned/
 # TMDB data (not redistributed)
 data/raw/tmdb/
 data/processed/films_tmdb.csv
+# VS Code settings
+.vscode/
